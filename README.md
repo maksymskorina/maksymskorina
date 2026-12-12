@@ -8,9 +8,9 @@
 
 ### Building software from scratch.
 
-yo
-
 Currently crafting independent software at **[Kshanex](https://github.com/kshanex)** (`kshanex.dev`).
 
-- **Web:** [maksymskorina.me](https://maksymskorina.me) · [kshanex.dev](https://kshanex.dev)
-- **Direct:** `hi@maksymskorina.me`
+yo
+
+- [maksymskorina.me](https://maksymskorina.me) · [kshanex.dev](https://kshanex.dev)
+- `hi@maksymskorina.me`

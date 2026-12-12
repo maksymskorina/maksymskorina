@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com">
-    <img src="./baner-lo.jpeg" alt="Kshanex" width="100%" />
+    <img src="./banner.jpeg" alt="Kshanex" width="100%" />
   </a>
 </div>
 

@@ -1,16 +1,16 @@
-## Hi there 👋
+<div align="center">
+  <a href="https://github.com">
+    <img src="./banner-lo.jpeg" alt="Kshanex" width="100%" />
+  </a>
+</div>
 
-<!--
-**maksymskorina/maksymskorina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br />
 
-Here are some ideas to get you started:
+### Building software from scratch.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+yo
+
+Currently crafting independent software at **[Kshanex](https://github.com)** (`kshanex.dev`).
+
+- **Web:** [maksymskorina.me](https://maksymskorina.me) · [kshanex.dev](https://kshanex.dev)
+- **Direct:** `hi@maksymskorina.me`
